@@ -1,21 +1,12 @@
 # Electrónica Digital – Circuitos en VHDL
 
-# 
+## Talleres de la materia \*\*Electrónica Digital\*\* (Ingeniería en Computación, Universidad Nacional de Río Negro). Incluye el diseño en VHDL de una \*\*ALU parametrizable de N bits\*\*, primero como circuito combinacional y luego con registros (circuito secuencial).
 
-# Talleres de la materia \*\*Electrónica Digital\*\* (Ingeniería en Computación, Universidad Nacional de Río Negro). Incluye el diseño en VHDL de una \*\*ALU parametrizable de N bits\*\*, primero como circuito combinacional y luego con registros (circuito secuencial).
 
-# 
+## Autor del código VHDL: Gonzalo Aburto  
 
-# \*\*Autor del código VHDL:\*\* Gonzalo Aburto  
-
-# \*\*Trabajo realizado en el Grupo 14, Comisión 1.\*\* Los informes de cada taller se armaron en grupo.
-
-# 
-
-# \## Contenido
-
-# 
-
+### Trabajo realizado en el Grupo 14, Comisión 1.\*\* Los informes de cada taller se armaron en grupo.
+## Contenido
 # | Taller | Tema | Módulos | Simulación |
 
 # |---|---|---|---|
