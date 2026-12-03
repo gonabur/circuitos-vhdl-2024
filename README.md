@@ -1,5 +1,6 @@
 # Electrónica Digital – Circuitos en VHDL
 
+<<<<<<< HEAD
 Talleres de la materia **Electrónica Digital** (Ingeniería en Computación, Universidad Nacional de Río Negro). Incluye el diseño en VHDL de una **ALU parametrizable de N bits**, primero como circuito combinacional y luego con registros (circuito secuencial).
 
 **Autor del código VHDL:** Gonzalo Aburto  
@@ -28,6 +29,16 @@ Todos los módulos trabajan con números de N bits en complemento a 2.
 |`11`|OR|
 
 ## Taller 4 – Circuitos secuenciales
+=======
+## Talleres de la materia \*\*Electrónica Digital\*\* (Ingeniería en Computación, Universidad Nacional de Río Negro). Incluye el diseño en VHDL de una \*\*ALU parametrizable de N bits\*\*, primero como circuito combinacional y luego con registros (circuito secuencial).
+
+
+## Autor del código VHDL: Gonzalo Aburto  
+
+### Trabajo realizado en el Grupo 14, Comisión 1.\*\* Los informes de cada taller se armaron en grupo.
+## Contenido
+# | Taller | Tema | Módulos | Simulación |
+>>>>>>> 9e5334bdc00652d67db80f7d433e2ae2782a7f13
 
 - **`reg_nbits`:** registro de salida restringida de N bits.
 - **`ALU_Reg_Nbits`:** la ALU del taller anterior con registros de N bits en las entradas y control de salida. Se opera con las señales `NroA`, `NroB`, `OP`, `W` (habilitación de los registros de entrada) y `EN_OUT` (habilitación de la salida).
