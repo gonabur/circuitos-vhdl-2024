@@ -1,4 +1,4 @@
-# \# Electrónica Digital – Circuitos en VHDL
+# Electrónica Digital – Circuitos en VHDL
 
 # 
 
